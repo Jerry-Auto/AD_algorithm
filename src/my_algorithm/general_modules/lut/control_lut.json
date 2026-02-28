@@ -1,0 +1,19 @@
+{
+  "input_names": [
+    "speed",
+    "acceleration"
+  ],
+  "output_name": "control_signal",
+  "speed_min": 0.0,
+  "speed_max": 60.0,
+  "speed_steps": 121,
+  "accel_min": -8.0,
+  "accel_max": 8.0,
+  "accel_steps": 33,
+  "dtype": "float32",
+  "shape": [
+    121,
+    33
+  ],
+  "description": "Control signal: positive=throttle, negative=brake"
+}
